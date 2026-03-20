@@ -150,7 +150,6 @@ function App() {
           className={vegOnly ? "activeBtn" : ""}
           onClick={() => {
             setVegOnly(!vegOnly);
-            setView("all");
           }}
         >
           🌱 Veg Only
